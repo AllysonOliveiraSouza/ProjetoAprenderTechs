@@ -1,0 +1,15 @@
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\bin\Debug\net10.0\SistemaTarefas.Infra.Data.deps.json
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\bin\Debug\net10.0\SistemaTarefas.Infra.Data.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\bin\Debug\net10.0\SistemaTarefas.Infra.Data.pdb
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\bin\Debug\net10.0\SistemaTarefas.Domain.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\bin\Debug\net10.0\SistemaTarefas.Domain.pdb
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\SistemaTarefas.Infra.Data.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\SistemaTarefas.Infra.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\SistemaTarefas.Infra.Data.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\SistemaTarefas.Infra.Data.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\SistemaTarefas.Infra.Data.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\SistemaT.3A5BDE6A.Up2Date
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\SistemaTarefas.Infra.Data.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\refint\SistemaTarefas.Infra.Data.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\SistemaTarefas.Infra.Data.pdb
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Infra.Data\obj\Debug\net10.0\ref\SistemaTarefas.Infra.Data.dll

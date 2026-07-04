@@ -1,0 +1,11 @@
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\bin\Debug\net10.0\SistemaTarefas.Domain.deps.json
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\bin\Debug\net10.0\SistemaTarefas.Domain.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\bin\Debug\net10.0\SistemaTarefas.Domain.pdb
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\obj\Debug\net10.0\SistemaTarefas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\obj\Debug\net10.0\SistemaTarefas.Domain.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\obj\Debug\net10.0\SistemaTarefas.Domain.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\obj\Debug\net10.0\SistemaTarefas.Domain.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\obj\Debug\net10.0\SistemaTarefas.Domain.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\obj\Debug\net10.0\refint\SistemaTarefas.Domain.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\obj\Debug\net10.0\SistemaTarefas.Domain.pdb
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Domain\obj\Debug\net10.0\ref\SistemaTarefas.Domain.dll

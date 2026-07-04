@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/0 - Presentation/">
+    <Project Path="SistemaTarefas.MVC/SistemaTarefas.MVC.csproj" Id="885ce730-9e25-406c-95a7-078e45fcff30" />
+  </Folder>
+  <Folder Name="/1 - Services/" />
+  <Folder Name="/2 - Application/">
+    <Project Path="SistemaTarefas.Application/SistemaTarefas.Application.csproj" Id="aaca3315-cc65-402c-9bc6-705926c426e1" />
+  </Folder>
+  <Folder Name="/3 - Domain/">
+    <Project Path="SistemaTarefas.Domain/SistemaTarefas.Domain.csproj" Id="5aa5897a-30e4-45c0-9576-c0cc79181673" />
+  </Folder>
+  <Folder Name="/4 - Infra/" />
+  <Folder Name="/4 - Infra/4.1 - CrossCutting/" />
+  <Folder Name="/4 - Infra/4.1 - Data/">
+    <Project Path="SistemaTarefas.Infra.Data/SistemaTarefas.Infra.Data.csproj" Id="7b93d08f-5751-48ef-97bb-55c868bac44a" />
+  </Folder>
+</Solution>

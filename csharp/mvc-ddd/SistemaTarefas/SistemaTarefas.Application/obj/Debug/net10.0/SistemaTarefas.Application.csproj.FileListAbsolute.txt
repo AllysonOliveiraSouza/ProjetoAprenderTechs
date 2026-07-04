@@ -1,0 +1,11 @@
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\bin\Debug\net10.0\SistemaTarefas.Application.deps.json
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\bin\Debug\net10.0\SistemaTarefas.Application.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\bin\Debug\net10.0\SistemaTarefas.Application.pdb
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\obj\Debug\net10.0\SistemaTarefas.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\obj\Debug\net10.0\SistemaTarefas.Application.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\obj\Debug\net10.0\SistemaTarefas.Application.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\obj\Debug\net10.0\SistemaTarefas.Application.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\obj\Debug\net10.0\SistemaTarefas.Application.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\obj\Debug\net10.0\refint\SistemaTarefas.Application.dll
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\obj\Debug\net10.0\SistemaTarefas.Application.pdb
+C:\Users\usuario\Desktop\Estudos\Projetos de estudo\ProjetaoAprenderTechs\Projeto\csharp\mvc-ddd\SistemaTarefas\SistemaTarefas.Application\obj\Debug\net10.0\ref\SistemaTarefas.Application.dll
